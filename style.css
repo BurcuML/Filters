@@ -1,7 +1,30 @@
-*{
-    box-sizing: border-box;
-    width: 100vh;
+
+.filter-box {
+    border-bottom: 1px solid #dee2e6;
 }
-.container {
-    border: 1px solid #ccc;
+
+.filter-box .card-header {
+    border-bottom: 0;
+    border-radius: 0;
 }
+
+.menu {
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.menu li {
+    margin-bottom: 3px;
+}
+
+.menu li>a {
+    color: #51585e;
+    text-decoration: none;
+}
+
+.scroll {
+    max-height: 200px;
+    overflow: auto;
+}
+
