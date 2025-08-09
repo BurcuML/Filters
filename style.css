@@ -1,0 +1,7 @@
+*{
+    box-sizing: border-box;
+    width: 100vh;
+}
+.container {
+    border: 1px solid #ccc;
+}
